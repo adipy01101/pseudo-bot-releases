@@ -1,11 +1,11 @@
 {
-  "version": "2.7.80",
+  "version": "2.7.81",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTOFhhUkc3UWlVME5WVEFva2pkcnA1YU5QT0haUXBtWmhXdnFENGR6d1ZGRmlCVGwrVTkrQkpNK2ErNGVsd1BRZXpLS2FWU1A1YklrWVB2SmZsU0dQbUN0MXc5YTFVWGc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTU2OTI5CWZpbGU6RGVza3RvcCBIdWJfMi43LjgwX3g2NC1zZXR1cC5leGUKWHFPdkQ2SlFMOHhTTkJ2a2krL0hRVlZNOUFqRGp1aVlNcUExbzdJcVVSeWJRdGRmOE9hRXdFazl1T08rK1pSTXJXRU9GaUpJd3BOM3Y4dlBkMnEvRGc9PQo=",
-      "url": "https://github.com/adipy01101/pseudo-bot-releases/releases/download/v2.7.80/Desktop.Hub_2.7.80_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTOFhhUkc3UWlVMEhucSthMUVhLzVFa2pZMVFGQlphSXVvTEpyTmRoVnhicDYzZzRxM3NrYUNacFBUTi83QmVhd3AyWWVPNm41T1VRaDlMcHJuR0o5WlVPZjdRZnlKRndZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjA3NzI2CWZpbGU6RGVza3RvcCBIdWJfMi43LjgxX3g2NC1zZXR1cC5leGUKK0tieVhmZHpxR0htejJKenJxTzVkZDVBVDQ2R2RzZDlNNkZ3WTFTM1h3NnE0TTlqUWpzS0hvRTEvRGNWOHoxdVk4MDdvZmdScm9sZWNPMDB0WlBlQ0E9PQo=",
+      "url": "https://github.com/adipy01101/pseudo-bot-releases/releases/download/v2.7.81/Desktop.Hub_2.7.81_x64-setup.exe"
     }
   },
-  "pub_date": "2026-12-18T01:22:31Z",
+  "pub_date": "2026-12-18T15:29:23Z",
   "notes": ""
 }
